@@ -8,6 +8,7 @@
   ],
   "date": "2026-3-8",
   "url": "https://github.com/ChloePrime/GunsmithLib",
+  "logo": "gunsmithlib_std_ammo:textures/ammo/slot/30x173_dp.png",
   "dependencies": {
     "tacz": "[1.1.7,)"
   }
