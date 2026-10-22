@@ -1,4 +1,5 @@
 {
+  "ads_preset": "tacz:renew",
   "model": "gunsmithlib_std_ammo:gun/autocannon_geo",
   "texture": "gunsmithlib_std_ammo:gun/uv/autocannon",
   "slot": "gunsmithlib_std_ammo:gun/slot/autocannon",
@@ -18,8 +19,12 @@
     }
   },
   "muzzle_flash": {
+    "type": "renew",
     "texture": "tacz:flash/common_muzzle_flash",
-    "scale": 1.5
+    "scale": 5,
+    "smoke_scale": 6.25,
+    "initial_speed_scale": 3.5,
+    "smoke_particle_count": 100
   },
   "shell": {
     "initial_velocity": [6, 2, -4.5],

@@ -1,4 +1,5 @@
 {
+  "ads_preset": "tacz:renew",
   "gunsmithlib_extension": {
     "descriptional_affixes": {
       "replace": [
@@ -26,8 +27,11 @@
     }
   },
   "muzzle_flash": {
+    "type": "renew",
     "texture": "tacz:flash/common_muzzle_flash",
-    "scale": 0.75
+    "scale": 0.75,
+    "smoke_scale": 1.45,
+    "initial_speed_scale": 1.5
   },
   "iron_zoom": 1.33,
   "zoom_model_fov": 48,
