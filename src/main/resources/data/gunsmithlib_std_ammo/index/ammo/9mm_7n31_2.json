@@ -7,5 +7,6 @@
   },
   "name": "gunsmithlib_std_ammo.ammo.9mm_7n31_2.name",
   "display": "gunsmithlib_std_ammo:9mm_7n31_2_display",
-  "stack_size": 60
+  "stack_size": 60,
+  "sort": 21002
 }

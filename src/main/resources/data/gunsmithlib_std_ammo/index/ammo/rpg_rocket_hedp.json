@@ -14,5 +14,6 @@
   },
   "name": "gunsmithlib_std_ammo.ammo.rpg_rocket_hedp.name",
   "display": "gunsmithlib_std_ammo:rpg_rocket_hedp_display",
-  "stack_size": 6
+  "stack_size": 6,
+  "sort": 21610
 }

@@ -31,5 +31,6 @@
   },
   "name": "gunsmithlib_std_ammo.ammo.308_wp.name",
   "display": "gunsmithlib_std_ammo:308_wp_display",
-  "stack_size": 60
+  "stack_size": 60,
+  "sort": 21403
 }

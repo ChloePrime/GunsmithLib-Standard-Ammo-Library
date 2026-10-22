@@ -8,5 +8,6 @@
   "name": "gunsmithlib_std_ammo.ammo.45acp_hacker.name",
   "tooltip": "gunsmithlib_std_ammo.ammo.45acp_hacker.desc",
   "display": "gunsmithlib_std_ammo:45acp_hacker_display",
-  "stack_size": 60
+  "stack_size": 60,
+  "sort": 21014
 }

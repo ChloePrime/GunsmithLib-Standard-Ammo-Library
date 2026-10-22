@@ -17,5 +17,6 @@
   "name": "gunsmithlib_std_ammo.ammo.12g_db.name",
   "tooltip": "gunsmithlib_std_ammo.ammo.12g_db.desc",
   "display": "gunsmithlib_std_ammo:12g_db_display",
-  "stack_size": 36
+  "stack_size": 36,
+  "sort": 21202
 }

@@ -20,5 +20,6 @@
   "name": "gunsmithlib_std_ammo.ammo.50bmg_aphei.name",
   "tooltip": "gunsmithlib_std_ammo.ammo.generic.aphei.desc",
   "display": "gunsmithlib_std_ammo:50bmg_aphei_display",
-  "stack_size": 30
+  "stack_size": 30,
+  "sort": 21513
 }

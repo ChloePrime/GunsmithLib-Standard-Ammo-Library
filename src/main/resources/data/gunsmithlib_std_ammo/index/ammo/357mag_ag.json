@@ -18,5 +18,6 @@
   "name": "gunsmithlib_std_ammo.ammo.357mag_ag.name",
   "tooltip": "gunsmithlib_std_ammo.ammo.357mag_ag.desc",
   "display": "gunsmithlib_std_ammo:357mag_ag_display",
-  "stack_size": 48
+  "stack_size": 48,
+  "sort": 21100
 }

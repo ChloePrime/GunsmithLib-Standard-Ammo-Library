@@ -8,5 +8,6 @@
   "name": "gunsmithlib_std_ammo.ammo.45acp_subsonic.name",
   "tooltip": "gunsmithlib_std_ammo.ammo.45acp_subsonic.desc",
   "display": "gunsmithlib_std_ammo:45acp_subsonic_display",
-  "stack_size": 60
+  "stack_size": 60,
+  "sort": 21013
 }

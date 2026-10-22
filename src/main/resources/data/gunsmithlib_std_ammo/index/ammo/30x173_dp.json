@@ -7,5 +7,6 @@
   },
   "name": "gunsmithlib_std_ammo.ammo.30x173_dp.name",
   "display": "gunsmithlib_std_ammo:30x173_dp_display",
-  "stack_size": 15
+  "stack_size": 15,
+  "sort": 21620
 }

@@ -19,5 +19,6 @@
   },
   "name": "gunsmithlib_std_ammo.ammo.50bmg_ap.name",
   "display": "gunsmithlib_std_ammo:50bmg_ap_display",
-  "stack_size": 30
+  "stack_size": 30,
+  "sort": 21510
 }
