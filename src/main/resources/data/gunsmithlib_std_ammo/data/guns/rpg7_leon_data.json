@@ -26,6 +26,7 @@
   "ammo_supply_box": {
     "active": false
   },
+  "allow_ammo_unload": false,
   "rpm": 150,
   "ammo_amount": 1,
   "bolt": "open_bolt",
