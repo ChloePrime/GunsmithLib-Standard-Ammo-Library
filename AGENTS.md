@@ -75,6 +75,7 @@ src/generated/resources/        DataGenerator 产物，也是主资源集的一�
 - 当前扩展字段包括 `slicing_shot`、`slicing_shot_model_override`、`price`、`redstone`。它们分别服务于切割弹头、切割弹头模型覆盖、交易价格和命中方块时的红石行为。
 - 新增扩展属性时：在 `GSAGunpackExtension` 增加字段/读取方法，沿用 `@GunpackProperty`；新增相应数据检查与使用方；在枪包 JSON 中保持扩展块可选，旧枪包缺少该字段时应安全回退。只在需要挂载新数据对象或新增反序列化入口时才改 Mixin。
 - `SlicingWarhead.Properties` 等嵌套数据有自己的 Codec/反序列化规则。改字段名或必填性前，先检查现有枪包 JSON 与网络/NBT 序列化路径。
+- 变体枪械数据应以当前分支的默认/基础枪械数据为底稿，只保留与弹种直接相关的差异（`ammo`、`bullet` 弹道/伤害/精度参数（含 `inaccuracy`）、`rpm` / `burst_data` 射速与连发参数、`recoil` 后坐力曲线、`gunsmithlib_extension` 中的弹药效果等）。部分旧变体可能沿用过旧版 TaCZ 的枪械数据；它们与当前默认枪械在切枪/装填时间、重量、脚本参数、配件白名单、`fire_mode_adjust` 等方面的差异不属于弹种特性。新增变体或适配新武器时不要整份照抄旧变体，也不要把这些遗留字段当成弹种规则；精度、RPM/连发和后坐力属于弹种特性，不应归入旧枪械数据。
 
 ### 4.3 数据驱动系统
 
