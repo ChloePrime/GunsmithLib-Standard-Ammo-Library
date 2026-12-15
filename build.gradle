@@ -107,11 +107,10 @@ dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
     // TACZ
-    implementation fg.deobf('curse.maven:timeless-and-classics-zero-1028108:8055552-sources-8055584')
+    implementation fg.deobf('curse.maven:timeless-and-classics-zero-1028108:9623132-sources-9640557')
     // implementation fg.deobf('curse.maven:timeless-and-classics-zero-1028108:7401617-sources-7401626')
-    implementation jarJar(fg.deobf('cn.chloeprime.gunsmithlib:gunsmithlib-forge-1.20.1-tacz1.1.8:6.4.0')) {
-        exclude group: '*', module: '*'
-        jarJar.ranged(it, "[6.4.0,)")
+    implementation jarJar(fg.deobf('cn.chloeprime.gunsmithlib:gunsmithlib-forge-1.20.1-tacz1.2.0:7.2.1')) {
+        jarJar.ranged(it, "[7.2.1,)")
     }
 
     // 枪械耐久，需要新版 forge
