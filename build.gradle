@@ -109,8 +109,8 @@ dependencies {
     // TACZ
     implementation fg.deobf('curse.maven:timeless-and-classics-zero-1028108:9623132-sources-9640557')
     // implementation fg.deobf('curse.maven:timeless-and-classics-zero-1028108:7401617-sources-7401626')
-    implementation jarJar(fg.deobf('cn.chloeprime.gunsmithlib:gunsmithlib-forge-1.20.1-tacz1.2.0:7.2.1')) {
-        jarJar.ranged(it, "[7.2.1,)")
+    implementation jarJar(fg.deobf("cn.chloeprime.gunsmithlib:gunsmithlib-forge-1.20.1-tacz$tacz_version:7.2.0")) {
+        jarJar.ranged(it, "[7.2.0,)")
     }
 
     // 枪械耐久，需要新版 forge
