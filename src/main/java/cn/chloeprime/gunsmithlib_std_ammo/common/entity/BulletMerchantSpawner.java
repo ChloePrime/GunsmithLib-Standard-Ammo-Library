@@ -130,6 +130,9 @@ public class BulletMerchantSpawner extends SavedData {
                 .filter(LivingEntity::isAlive)
                 .filter(pl -> !pl.isSpectator())
                 .toList();
+        if (players.isEmpty()) {
+            return false;
+        }
         var player = players.get(overworld.getRandom().nextInt(players.size()));
         if (player == null) {
             return false;
